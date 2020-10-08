@@ -57,7 +57,7 @@ char *concat_params(int argc , char **argv)
     }
         
 }
-
+/*
 int main(int argc, char **argv)
 {
     char *yo = concat_params(argc, argv);
@@ -65,4 +65,4 @@ int main(int argc, char **argv)
     free(yo);
     return 0;
 }
-    
+*/    
