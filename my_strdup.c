@@ -6,13 +6,19 @@
 */
 #include <stdlib.h>
 
+int my_putchar(char c)
+{
+    write(1, &c, 1);
+}
+
+
 int  my_putstr(char  const *str)
 {
     int i = 0;
 
     while(str[i] != '\0')
     {
-        putchar(str[i]);
+        my_putchar(str[i]);
         i = i + 1;
     }
 }
@@ -31,7 +37,7 @@ char *my_strdup(char const *src)
     char *str;
     int len = my_strlen(src);
     int a = 0;
-
+    
     str = malloc(sizeof(char) * len);
     while (a < len)
     {
@@ -41,13 +47,13 @@ char *my_strdup(char const *src)
     str[a] = '\0';
     return str;
 }
-/*
+
 int main ()
 {
-    char *dest = my_strdup("bababe");
-    my_putstr(dest);
-    putchar('\n');
+  char *dest = my_strdup("bababe");
+  my_putstr(dest);
+  my_putchar('\n');
     free(dest);
     return 0;
 }
-*/    
+    
