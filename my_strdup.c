@@ -47,7 +47,7 @@ char *my_strdup(char const *src)
     str[a] = '\0';
     return str;
 }
-
+/*
 int main ()
 {
   char *dest = my_strdup("bababe");
@@ -56,4 +56,4 @@ int main ()
     free(dest);
     return 0;
 }
-    
+*/    
