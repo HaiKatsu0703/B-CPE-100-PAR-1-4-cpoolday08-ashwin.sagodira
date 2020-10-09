@@ -30,7 +30,7 @@ int  my_putstr(char const *str)
 
 char *my_strcat(char *dest , char  const *src)
 {
-    size_t dest_len = strlen(dest);
+    size_t dest_len = my_strlen(dest);
     size_t i;
 
     for (i = 0 ; src[i] != '\0' ; i++)
@@ -44,7 +44,7 @@ char *concat_params(int argc , char **argv)
     int nb = argc - 1;
     for (int i = 1; i < argc; i++)
     {
-        nb += strlen(argv[i]);
+        nb += my_strlen(argv[i]);
     }
     char *dest = malloc(sizeof(char) * nb);
     {
