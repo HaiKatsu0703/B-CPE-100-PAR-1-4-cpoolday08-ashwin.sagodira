@@ -42,13 +42,13 @@ char *my_strcat(char *dest , char  const *src)
 char *concat_params(int argc , char **argv)
 {
     int nb = argc - 1;
-    for (int i = 1; i < argc; i++)
+    for (int i = 0; i < argc; i++)
     {
         nb += my_strlen(argv[i]);
     }
     char *dest = malloc(sizeof(char) * nb);
     {
-        for (int i = 1; i < argc; i++)
+        for (int i = 0; i < argc; i++)
     {
         dest = my_strcat(dest, argv[i]);
         dest = my_strcat(dest, "\n");        
@@ -63,4 +63,4 @@ int  main(int ac , char **av)
 	my_putstr(concat_params(ac, av));
 	return (EXIT_SUCCESS);
 }
-*/    
+*/
