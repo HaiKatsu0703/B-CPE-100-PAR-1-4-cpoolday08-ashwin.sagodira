@@ -5,7 +5,7 @@
 ** 
 */
 #include <stddef.h>
-
+/*
 int my_putchar(char c)
 {
     write(1, &c, 1);
@@ -21,7 +21,7 @@ int  my_putstr(char const *str)
         i = i + 1;
     }
 }
-
+*/
 int  my_show_word_array(char * const *tab)
 {
     int i = 0;

@@ -5,7 +5,7 @@
 ** task01 Write a function that allocates memory and copies the string given as argument in it.
 */
 #include <stdlib.h>
-
+/*
 int my_putchar(char c)
 {
     write(1, &c, 1);
@@ -29,7 +29,7 @@ int my_strlen(char const *str)
     }
     return(i);
 }
-
+*/
 char *my_strdup(char const *src)
 {
     char *str;
