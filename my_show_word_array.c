@@ -6,20 +6,20 @@
 */
 #include <stddef.h>
 
-int  my_putstr(char const *str)
-{
-    int i = 0;
-
-    while(str[i] != '\0')
-    {
-        putchar(str[i]);
-        i = i + 1;
-    }
-}
-
 int my_putchar(char c)
 {
     write(1, &c, 1);
+}
+
+int  my_putstr(char const *str)
+{
+    int i = 0;
+    
+    while(str[i] != '\0')
+    {
+        my_putchar(str[i]);
+        i = i + 1;
+    }
 }
 
 int  my_show_word_array(char * const *tab)
@@ -28,7 +28,7 @@ int  my_show_word_array(char * const *tab)
     while (tab[i] != NULL)
     {
         my_putstr(tab[i]);
-        putchar('\n');
+        my_putchar('\n');
         i++;
     }
     return 0;

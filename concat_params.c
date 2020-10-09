@@ -8,6 +8,11 @@
 #include <string.h>
 #include <stdlib.h>
 
+int my_putchar(char c)
+{
+    write(1, &c, 1);
+}
+
 int my_strlen(char const *str)
 {
     int i = 0;
@@ -23,7 +28,7 @@ int  my_putstr(char const *str)
 
     while (str[i] != '\0')
     {
-        putchar(str[i]);
+        my_putchar(str[i]);
         i++;
     }
 }
@@ -57,12 +62,10 @@ char *concat_params(int argc , char **argv)
     }
         
 }
-/*
-int main(int argc, char **argv)
+
+int  main(int ac , char **av)
 {
-    char *yo = concat_params(argc, argv);
-    my_putstr(yo);
-    free(yo);
-    return 0;
-}
-*/    
+	my_putstr(concat_params(ac, av));
+	return (EXIT_SUCCESS);
+}    
+
