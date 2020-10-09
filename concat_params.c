@@ -41,7 +41,7 @@ char *my_strcat(char *dest , char  const *src)
 */
 char *concat_params(int argc , char **argv)
 {
-    int nb = argc - 1;
+    int nb = argc;
     for (int i = 0; i < argc; i++)
     {
         nb += my_strlen(argv[i]);
